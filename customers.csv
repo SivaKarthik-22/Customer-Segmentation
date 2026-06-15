@@ -1,0 +1,501 @@
+customer_id,age,gender,income,purchase_frequency,average_order_value,recency_days,product_interest,loyalty_tier,annual_spend
+1,56,Female,34536.0,13,56.23,18.0,Electronics,Bronze,8771.88
+2,69,Female,92532.0,2,65.76,23.0,Electronics,Bronze,1578.24
+3,46,Female,62156.0,6,37.85,1.0,Apparel,Platinum,2725.2
+4,32,Female,57316.0,5,73.41,31.0,Sports,Bronze,4404.6
+5,60,Male,46782.0,4,91.55,3.0,Electronics,Gold,4394.4
+6,25,Male,35213.0,10,67.53,17.0,Beauty,Bronze,8103.6
+7,38,Male,79817.0,1,98.2,10.0,Electronics,Gold,1178.4
+8,56,Female,66320.0,7,46.75,24.0,Home & Garden,Silver,3927.0
+9,36,Male,41781.0,6,110.12,4.0,Apparel,Gold,7928.64
+10,40,Male,41689.0,5,79.26,35.0,Beauty,Gold,4755.6
+11,28,Male,58956.0,6,129.08,48.0,Apparel,Bronze,9293.76
+12,28,Male,95042.0,9,159.5,5.0,Home & Garden,Bronze,17226.0
+13,41,Female,60327.0,7,58.54,3.0,Apparel,Bronze,4917.36
+14,70,Female,37943.0,7,59.98,5.0,Beauty,Silver,5038.32
+15,53,Female,60577.0,5,66.38,63.0,Sports,Gold,3982.8
+16,57,Male,60091.0,4,95.85,23.0,Electronics,Silver,4600.8
+17,41,Female,20000.0,7,121.41,19.0,Sports,Silver,10198.44
+18,20,Female,64023.0,7,52.15,3.0,Home & Garden,Bronze,4380.6
+19,39,Female,60843.0,3,88.34,31.0,Electronics,Gold,3180.24
+20,70,Female,77532.0,3,70.24,61.0,Apparel,Platinum,2528.64
+21,19,Male,98281.0,6,96.63,53.0,Electronics,Bronze,6957.36
+22,41,Male,85278.0,9,127.83,30.0,Beauty,Silver,13805.64
+23,61,Female,60160.0,6,66.59,2.0,Beauty,Bronze,4794.48
+24,47,Female,45083.0,8,16.55,4.0,Electronics,Silver,1588.8
+25,55,Male,111320.0,8,101.04,2.0,Home & Garden,Silver,9699.84
+26,19,Female,66066.0,5,45.86,9.0,Beauty,Bronze,2751.6
+27,38,Female,65251.0,5,69.99,4.0,Sports,Silver,4199.4
+28,50,Female,64566.0,9,102.55,9.0,Home & Garden,Bronze,11075.4
+29,29,Female,68566.0,8,85.41,15.0,Sports,Silver,8199.36
+30,39,Male,62402.0,7,71.44,86.0,Home & Garden,Silver,6000.96
+31,61,Male,54674.0,7,54.84,28.0,Apparel,Bronze,4606.56
+32,42,Female,55157.0,2,10.0,54.0,Sports,Gold,240.0
+33,66,Female,64410.0,7,99.44,37.0,Home & Garden,Silver,8352.96
+34,44,Male,55218.0,5,66.15,4.0,Home & Garden,Bronze,3969.0
+35,59,Male,52169.0,3,127.97,40.0,Home & Garden,Bronze,4606.92
+36,45,Male,66916.0,5,88.93,10.0,Sports,Gold,5335.8
+37,33,Male,60410.0,4,56.06,31.0,Beauty,Platinum,2690.88
+38,32,Female,92072.0,8,112.34,13.0,Apparel,Bronze,10784.64
+39,64,Female,20000.0,8,115.29,120.0,Apparel,Bronze,11067.84
+40,68,Male,84647.0,3,67.33,9.0,Home & Garden,Bronze,2423.88
+41,61,Female,87430.0,4,116.78,10.0,Home & Garden,Silver,5605.44
+42,69,Male,27679.0,7,55.56,80.0,Apparel,Bronze,4667.04
+43,20,Male,58832.0,4,80.59,1.0,Beauty,Bronze,3868.32
+44,54,Male,58314.0,11,95.0,36.0,Home & Garden,Silver,12540.0
+45,68,Female,39665.0,5,102.47,39.0,Apparel,Silver,6148.2
+46,24,Male,50999.0,6,96.75,54.0,Electronics,Bronze,6966.0
+47,38,Female,45010.0,4,63.36,110.0,Apparel,Silver,3041.28
+48,26,Male,96541.0,3,113.28,111.0,Sports,Silver,4078.08
+49,56,Male,81842.0,7,70.65,2.0,Apparel,Bronze,5934.6
+50,35,Female,87888.0,4,55.08,52.0,Electronics,Bronze,2643.84
+51,21,Non-binary,77990.0,1,55.6,31.0,Home & Garden,Gold,667.2
+52,42,Male,44677.0,6,142.9,31.0,Apparel,Bronze,10288.8
+53,31,Female,55559.0,7,49.03,4.0,Electronics,Silver,4118.52
+54,67,Female,73809.0,9,120.21,32.0,Apparel,Gold,12982.68
+55,26,Female,43002.0,6,35.26,120.0,Home & Garden,Bronze,2538.72
+56,43,Female,77834.0,10,92.08,73.0,Home & Garden,Bronze,11049.6
+57,70,Female,60674.0,8,85.4,17.0,Apparel,Silver,8198.4
+58,19,Male,58253.0,5,131.74,1.0,Apparel,Gold,7904.4
+59,37,Female,77797.0,11,52.1,13.0,Sports,Gold,6877.2
+60,45,Female,72997.0,2,42.43,53.0,Apparel,Silver,1018.32
+61,64,Male,58503.0,7,70.92,36.0,Apparel,Bronze,5957.28
+62,24,Female,85868.0,5,133.27,18.0,Apparel,Silver,7996.2
+63,61,Male,45541.0,5,44.05,2.0,Apparel,Silver,2643.0
+64,25,Female,76087.0,6,10.0,17.0,Beauty,Silver,720.0
+65,64,Female,75676.0,6,77.09,19.0,Electronics,Bronze,5550.48
+66,52,Male,59428.0,7,108.23,79.0,Beauty,Bronze,9091.32
+67,31,Male,70870.0,9,39.52,31.0,Electronics,Gold,4268.16
+68,34,Male,42480.0,6,104.68,11.0,Apparel,Silver,7536.96
+69,53,Male,81632.0,3,38.74,22.0,Beauty,Bronze,1394.64
+70,67,Male,61672.0,9,69.87,2.0,Apparel,Bronze,7545.96
+71,57,Female,55591.0,7,101.34,108.0,Home & Garden,Gold,8512.56
+72,21,Female,83882.0,1,33.44,13.0,Electronics,Silver,401.28
+73,19,Male,52322.0,9,81.35,19.0,Beauty,Bronze,8785.8
+74,23,Male,39648.0,4,117.52,13.0,Electronics,Bronze,5640.96
+75,59,Non-binary,36981.0,7,91.59,34.0,Sports,Bronze,7693.56
+76,21,Female,75908.0,4,49.78,33.0,Electronics,Gold,2389.44
+77,46,Female,41952.0,5,128.16,38.0,Sports,Silver,7689.6
+78,35,Male,96586.0,5,98.04,9.0,Apparel,Silver,5882.4
+79,43,Female,27525.0,4,10.0,11.0,Beauty,Silver,480.0
+80,61,Male,95536.0,5,105.25,4.0,Apparel,Bronze,6315.0
+81,51,Male,68798.0,6,55.0,32.0,Sports,Gold,3960.0
+82,27,Female,63259.0,7,81.88,1.0,Electronics,Silver,6877.92
+83,53,Male,55191.0,5,110.28,27.0,Electronics,Bronze,6616.8
+84,31,Male,72184.0,5,55.76,61.0,Home & Garden,Bronze,3345.6
+85,48,Female,64323.0,5,17.4,66.0,Electronics,Silver,1044.0
+86,65,Male,84859.0,6,127.69,18.0,Electronics,Gold,9193.68
+87,32,Male,67056.0,5,115.76,18.0,Sports,Bronze,6945.6
+88,25,Male,67705.0,8,71.95,2.0,Sports,Gold,6907.2
+89,31,Female,58455.0,4,104.87,33.0,Apparel,Gold,5033.76
+90,40,Male,63975.0,7,62.07,52.0,Sports,Bronze,5213.88
+91,57,Female,70540.0,9,78.39,8.0,Home & Garden,Bronze,8466.12
+92,38,Female,34217.0,10,69.95,16.0,Apparel,Bronze,8394.0
+93,33,Male,40733.0,5,63.49,55.0,Beauty,Silver,3809.4
+94,62,Female,78379.0,10,87.58,63.0,Home & Garden,Bronze,10509.6
+95,35,Female,68076.0,3,32.71,8.0,Sports,Bronze,1177.56
+96,64,Male,61688.0,6,66.19,24.0,Apparel,Silver,4765.68
+97,70,Male,65332.0,10,86.01,6.0,Beauty,Silver,10321.2
+98,41,Male,71256.0,5,139.33,3.0,Electronics,Bronze,8359.8
+99,43,Male,55284.0,6,34.14,73.0,Electronics,Silver,2458.08
+100,42,Female,50991.0,8,93.22,52.0,Electronics,Silver,8949.12
+101,62,Female,68525.0,7,97.06,43.0,Sports,Silver,8153.04
+102,58,Female,47389.0,2,10.0,1.0,Beauty,Gold,240.0
+103,46,Male,72349.0,11,89.37,56.0,Beauty,Bronze,11796.84
+104,32,Male,34353.0,7,105.81,17.0,Home & Garden,Gold,8888.04
+105,62,Male,83525.0,5,95.6,13.0,Apparel,Silver,5736.0
+106,18,Male,73507.0,6,72.06,24.0,Electronics,Silver,5188.32
+107,42,Female,69609.0,6,86.66,3.0,Apparel,Silver,6239.52
+108,24,Male,82688.0,2,80.94,42.0,Apparel,Silver,1942.56
+109,26,Female,94979.0,5,15.87,26.0,Beauty,Bronze,952.2
+110,41,Male,83259.0,7,81.77,6.0,Home & Garden,Silver,6868.68
+111,18,Female,31864.0,6,62.15,6.0,Electronics,Silver,4474.8
+112,61,Male,41968.0,7,50.33,6.0,Electronics,Silver,4227.72
+113,25,Female,53753.0,9,161.97,2.0,Electronics,Bronze,17492.76
+114,41,Female,65470.0,6,118.84,27.0,Apparel,Gold,8556.48
+115,28,Female,74318.0,8,34.74,55.0,Sports,Silver,3335.04
+116,68,Male,51937.0,3,87.13,1.0,Home & Garden,Bronze,3136.68
+117,34,Male,68362.0,6,126.03,2.0,Beauty,Silver,9074.16
+118,25,Female,51403.0,2,22.63,26.0,Home & Garden,Gold,543.12
+119,52,Female,53993.0,1,77.69,51.0,Apparel,Gold,932.28
+120,52,Male,39680.0,2,79.34,12.0,Electronics,Silver,1904.16
+121,50,Female,48382.0,6,30.39,13.0,Sports,Gold,2188.08
+122,22,Male,40670.0,8,88.28,27.0,Beauty,Bronze,8474.88
+123,59,Male,47434.0,7,114.07,10.0,Electronics,Silver,9581.88
+124,56,Female,83966.0,3,127.78,1.0,Home & Garden,Gold,4600.08
+125,58,Female,47911.0,3,66.27,40.0,Home & Garden,Gold,2385.72
+126,45,Non-binary,112383.0,6,162.56,29.0,Home & Garden,Silver,11704.32
+127,24,Female,73880.0,3,10.0,26.0,Sports,Gold,360.0
+128,26,Female,68327.0,6,87.47,41.0,Home & Garden,Bronze,6297.84
+129,25,Male,49550.0,7,25.57,34.0,Home & Garden,Gold,2147.88
+130,29,Male,77606.0,2,78.16,7.0,Electronics,Bronze,1875.84
+131,51,Non-binary,54639.0,4,56.73,13.0,Electronics,Bronze,2723.04
+132,50,Male,67196.0,8,92.74,4.0,Electronics,Bronze,8903.04
+133,65,Female,111082.0,9,70.56,4.0,Electronics,Silver,7620.48
+134,40,Female,63271.0,7,46.09,34.0,Beauty,Bronze,3871.56
+135,41,Male,85687.0,4,48.39,59.0,Beauty,Bronze,2322.72
+136,54,Male,52343.0,5,142.64,99.0,Electronics,Bronze,8558.4
+137,52,Female,64370.0,7,90.52,30.0,Beauty,Bronze,7603.68
+138,61,Male,96874.0,5,15.43,6.0,Electronics,Silver,925.8
+139,57,Female,53715.0,2,94.28,3.0,Apparel,Silver,2262.72
+140,39,Male,97624.0,3,68.19,50.0,Apparel,Bronze,2454.84
+141,44,Female,77740.0,10,75.16,26.0,Apparel,Silver,9019.2
+142,52,Female,54876.0,7,103.7,29.0,Apparel,Gold,8710.8
+143,18,Female,76383.0,4,116.41,46.0,Home & Garden,Gold,5587.68
+144,52,Female,82506.0,6,44.94,36.0,Apparel,Bronze,3235.68
+145,54,Female,76193.0,9,73.96,54.0,Sports,Silver,7987.68
+146,64,Male,36736.0,4,55.89,2.0,Electronics,Bronze,2682.72
+147,31,Male,51912.0,9,95.89,41.0,Electronics,Bronze,10356.12
+148,20,Male,60545.0,9,66.87,57.0,Electronics,Bronze,7221.96
+149,18,Non-binary,63660.0,10,76.02,10.0,Home & Garden,Gold,9122.4
+150,22,Female,76172.0,8,65.54,31.0,Electronics,Bronze,6291.84
+151,43,Female,68199.0,5,71.29,11.0,Beauty,Bronze,4277.4
+152,31,Male,40964.0,6,134.66,95.0,Home & Garden,Bronze,9695.52
+153,56,Female,71844.0,4,158.68,1.0,Home & Garden,Gold,7616.64
+154,44,Non-binary,75991.0,4,88.2,26.0,Home & Garden,Silver,4233.6
+155,26,Female,75076.0,10,71.5,5.0,Electronics,Bronze,8580.0
+156,32,Non-binary,84454.0,4,19.15,37.0,Electronics,Silver,919.2
+157,32,Female,80011.0,4,48.39,6.0,Apparel,Silver,2322.72
+158,43,Male,73265.0,7,70.56,8.0,Home & Garden,Silver,5927.04
+159,59,Male,63737.0,3,49.97,20.0,Electronics,Bronze,1798.92
+160,30,Non-binary,35103.0,8,53.65,74.0,Electronics,Gold,5150.4
+161,68,Female,72733.0,8,130.14,7.0,Sports,Bronze,12493.44
+162,49,Male,68738.0,7,76.01,5.0,Electronics,Silver,6384.84
+163,56,Non-binary,69888.0,5,79.14,43.0,Beauty,Bronze,4748.4
+164,66,Male,42019.0,4,51.4,21.0,Beauty,Bronze,2467.2
+165,69,Male,45541.0,1,116.21,73.0,Apparel,Bronze,1394.52
+166,49,Male,83957.0,4,67.56,5.0,Electronics,Silver,3242.88
+167,21,Female,64288.0,2,56.77,31.0,Electronics,Bronze,1362.48
+168,47,Male,77267.0,4,19.67,8.0,Beauty,Gold,944.16
+169,54,Male,65510.0,8,72.86,5.0,Home & Garden,Bronze,6994.56
+170,40,Male,65536.0,5,55.68,35.0,Beauty,Silver,3340.8
+171,56,Female,81889.0,8,133.96,27.0,Sports,Gold,12860.16
+172,62,Female,55711.0,6,139.54,42.0,Beauty,Silver,10046.88
+173,32,Male,66730.0,4,31.77,11.0,Electronics,Silver,1524.96
+174,60,Male,56679.0,9,35.72,18.0,Apparel,Silver,3857.76
+175,46,Female,57179.0,6,65.33,16.0,Sports,Bronze,4703.76
+176,53,Male,59435.0,6,46.44,120.0,Electronics,Gold,3343.68
+177,30,Female,68998.0,4,82.61,10.0,Electronics,Bronze,3965.28
+178,49,Female,56383.0,2,63.57,10.0,Beauty,Silver,1525.68
+179,24,Female,87604.0,6,84.82,13.0,Apparel,Silver,6107.04
+180,68,Female,48897.0,9,110.56,25.0,Sports,Bronze,11940.48
+181,39,Male,61636.0,3,37.75,9.0,Home & Garden,Bronze,1359.0
+182,45,Female,57085.0,2,109.83,74.0,Electronics,Silver,2635.92
+183,19,Non-binary,91046.0,4,49.5,9.0,Sports,Gold,2376.0
+184,59,Non-binary,68538.0,7,150.2,68.0,Apparel,Gold,12616.8
+185,62,Male,83573.0,4,131.73,3.0,Apparel,Silver,6323.04
+186,70,Male,38260.0,4,71.04,32.0,Apparel,Silver,3409.92
+187,23,Female,69807.0,8,41.27,71.0,Electronics,Gold,3961.92
+188,45,Male,81013.0,5,34.58,6.0,Home & Garden,Bronze,2074.8
+189,45,Male,66481.0,8,105.58,104.0,Electronics,Bronze,10135.68
+190,61,Female,84179.0,4,73.94,18.0,Apparel,Silver,3549.12
+191,61,Male,55689.0,6,107.44,87.0,Apparel,Gold,7735.68
+192,37,Male,90368.0,6,152.15,34.0,Beauty,Gold,10954.8
+193,47,Male,106380.0,3,48.04,11.0,Beauty,Silver,1729.44
+194,28,Male,58469.0,7,31.95,6.0,Electronics,Bronze,2683.8
+195,45,Male,56981.0,8,81.74,11.0,Apparel,Silver,7847.04
+196,42,Female,91161.0,11,115.07,3.0,Apparel,Bronze,15189.24
+197,56,Male,93432.0,8,42.08,5.0,Electronics,Bronze,4039.68
+198,50,Male,55589.0,3,76.21,3.0,Beauty,Gold,2743.56
+199,18,Female,57437.0,6,122.95,16.0,Beauty,Bronze,8852.4
+200,44,Female,59928.0,3,17.85,48.0,Electronics,Gold,642.6
+201,69,Female,40800.0,6,83.24,5.0,Apparel,Silver,5993.28
+202,30,Male,48464.0,9,56.1,4.0,Electronics,Silver,6058.8
+203,58,Non-binary,46925.0,5,79.35,31.0,Home & Garden,Bronze,4761.0
+204,20,Female,51180.0,2,99.84,7.0,Electronics,Bronze,2396.16
+205,56,Male,64376.0,8,82.73,3.0,Sports,Bronze,7942.08
+206,23,Female,69216.0,9,39.64,5.0,Beauty,Platinum,4281.12
+207,25,Non-binary,92909.0,5,57.46,77.0,Apparel,Gold,3447.6
+208,44,Male,47030.0,7,124.93,52.0,Home & Garden,Silver,10494.12
+209,26,Male,82718.0,7,86.51,13.0,Sports,Bronze,7266.84
+210,54,Female,61148.0,2,104.41,32.0,Home & Garden,Gold,2505.84
+211,50,Female,64110.0,5,83.76,23.0,Electronics,Bronze,5025.6
+212,68,Female,77147.0,2,103.32,34.0,Apparel,Bronze,2479.68
+213,59,Female,44791.0,9,61.13,34.0,Sports,Silver,6602.04
+214,61,Male,71883.0,10,48.14,30.0,Home & Garden,Gold,5776.8
+215,41,Male,67996.0,6,101.73,9.0,Home & Garden,Bronze,7324.56
+216,32,Non-binary,73864.0,6,114.46,1.0,Sports,Bronze,8241.12
+217,49,Non-binary,70205.0,13,43.0,18.0,Sports,Gold,6708.0
+218,49,Male,109195.0,10,54.84,66.0,Sports,Bronze,6580.8
+219,41,Male,53521.0,5,69.29,25.0,Electronics,Bronze,4157.4
+220,58,Male,55442.0,8,131.69,54.0,Home & Garden,Silver,12642.24
+221,69,Male,53783.0,7,94.71,120.0,Beauty,Gold,7955.64
+222,66,Female,55001.0,7,28.66,5.0,Beauty,Silver,2407.44
+223,66,Female,53527.0,5,71.75,35.0,Home & Garden,Platinum,4305.0
+224,69,Female,86402.0,4,66.39,34.0,Electronics,Silver,3186.72
+225,29,Male,90569.0,6,33.94,117.0,Beauty,Bronze,2443.68
+226,56,Male,54727.0,4,71.33,120.0,Beauty,Platinum,3423.84
+227,19,Female,50018.0,7,64.85,35.0,Electronics,Silver,5447.4
+228,20,Male,73485.0,4,62.34,8.0,Home & Garden,Bronze,2992.32
+229,66,Male,55060.0,6,60.74,48.0,Electronics,Silver,4373.28
+230,54,Female,76393.0,5,126.5,3.0,Apparel,Bronze,7590.0
+231,66,Female,68653.0,5,62.27,46.0,Electronics,Bronze,3736.2
+232,34,Male,37717.0,3,76.74,72.0,Apparel,Bronze,2762.64
+233,66,Male,92855.0,4,72.94,14.0,Home & Garden,Silver,3501.12
+234,19,Male,97326.0,10,57.32,30.0,Home & Garden,Gold,6878.4
+235,19,Male,53970.0,8,77.78,17.0,Beauty,Silver,7466.88
+236,45,Male,58021.0,2,77.29,17.0,Beauty,Platinum,1854.96
+237,40,Male,70146.0,7,77.79,11.0,Electronics,Bronze,6534.36
+238,54,Male,71020.0,2,44.93,43.0,Electronics,Bronze,1078.32
+239,49,Male,76854.0,6,67.79,83.0,Sports,Bronze,4880.88
+240,50,Female,101184.0,6,101.61,85.0,Electronics,Bronze,7315.92
+241,18,Female,61815.0,3,68.71,6.0,Sports,Bronze,2473.56
+242,36,Female,50631.0,3,80.66,62.0,Sports,Gold,2903.76
+243,19,Male,40172.0,11,80.85,40.0,Home & Garden,Gold,10672.2
+244,70,Male,51843.0,7,89.61,9.0,Sports,Platinum,7527.24
+245,61,Male,64404.0,8,94.55,2.0,Electronics,Bronze,9076.8
+246,43,Female,97302.0,7,68.9,9.0,Apparel,Gold,5787.6
+247,49,Female,55683.0,3,43.1,73.0,Home & Garden,Bronze,1551.6
+248,23,Female,69028.0,4,32.34,30.0,Apparel,Bronze,1552.32
+249,49,Female,64704.0,4,110.62,38.0,Sports,Gold,5309.76
+250,21,Male,86391.0,6,101.96,9.0,Electronics,Silver,7341.12
+251,28,Female,110485.0,5,97.73,38.0,Home & Garden,Bronze,5863.8
+252,34,Female,55444.0,11,103.39,1.0,Home & Garden,Silver,13647.48
+253,55,Male,56190.0,10,69.35,14.0,Home & Garden,Bronze,8322.0
+254,41,Female,83795.0,5,53.13,30.0,Apparel,Silver,3187.8
+255,22,Male,77274.0,1,40.69,5.0,Apparel,Silver,488.28
+256,69,Male,98241.0,5,36.87,52.0,Sports,Platinum,2212.2
+257,51,Female,75511.0,4,117.43,8.0,Electronics,Bronze,5636.64
+258,23,Male,58533.0,4,57.74,32.0,Beauty,Bronze,2771.52
+259,39,Male,75632.0,7,111.92,16.0,Home & Garden,Silver,9401.28
+260,28,Male,84957.0,9,68.46,27.0,Beauty,Silver,7393.68
+261,65,Female,79769.0,4,51.33,3.0,Beauty,Bronze,2463.84
+262,33,Male,74131.0,6,36.7,1.0,Electronics,Silver,2642.4
+263,50,Male,84200.0,6,54.41,72.0,Home & Garden,Gold,3917.52
+264,26,Female,86047.0,5,124.64,9.0,Sports,Gold,7478.4
+265,23,Female,89879.0,8,37.05,51.0,Apparel,Gold,3556.8
+266,33,Non-binary,76677.0,6,149.09,120.0,Sports,Gold,10734.48
+267,46,Male,61992.0,4,45.58,7.0,Apparel,Silver,2187.84
+268,20,Female,67641.0,7,101.25,9.0,Electronics,Gold,8505.0
+269,37,Male,86717.0,5,69.92,33.0,Apparel,Bronze,4195.2
+270,53,Female,50295.0,2,63.78,101.0,Sports,Bronze,1530.72
+271,36,Female,71636.0,2,30.5,74.0,Apparel,Bronze,732.0
+272,43,Female,57920.0,10,71.56,21.0,Sports,Silver,8587.2
+273,20,Female,65517.0,10,34.46,48.0,Sports,Bronze,4135.2
+274,36,Female,88012.0,7,16.14,4.0,Apparel,Platinum,1355.76
+275,37,Female,68440.0,6,79.19,114.0,Electronics,Bronze,5701.68
+276,49,Male,65836.0,6,52.76,100.0,Beauty,Bronze,3798.72
+277,24,Female,40523.0,6,133.95,5.0,Apparel,Silver,9644.4
+278,69,Female,78433.0,8,110.0,11.0,Beauty,Bronze,10560.0
+279,58,Male,76619.0,4,134.41,3.0,Apparel,Bronze,6451.68
+280,50,Female,103939.0,3,51.17,10.0,Home & Garden,Bronze,1842.12
+281,57,Male,59460.0,6,79.76,51.0,Beauty,Silver,5742.72
+282,56,Female,68945.0,7,10.0,14.0,Apparel,Silver,840.0
+283,35,Female,69489.0,7,65.14,3.0,Apparel,Gold,5471.76
+284,57,Female,93394.0,2,78.45,13.0,Apparel,Silver,1882.8
+285,18,Female,63285.0,6,80.39,120.0,Apparel,Silver,5788.08
+286,28,Female,70022.0,8,73.52,30.0,Home & Garden,Bronze,7057.92
+287,45,Female,75942.0,11,77.33,16.0,Beauty,Bronze,10207.56
+288,42,Female,68359.0,8,10.0,5.0,Apparel,Gold,960.0
+289,67,Female,56964.0,9,83.97,120.0,Home & Garden,Bronze,9068.76
+290,40,Female,68494.0,5,91.92,52.0,Beauty,Bronze,5515.2
+291,48,Female,84325.0,4,121.83,10.0,Apparel,Gold,5847.84
+292,47,Female,46523.0,10,87.91,2.0,Apparel,Silver,10549.2
+293,59,Male,67393.0,5,70.42,2.0,Sports,Bronze,4225.2
+294,52,Male,52398.0,2,113.67,4.0,Beauty,Bronze,2728.08
+295,24,Female,86511.0,9,10.0,26.0,Home & Garden,Gold,1080.0
+296,33,Male,37583.0,8,56.98,79.0,Home & Garden,Gold,5470.08
+297,43,Male,54939.0,6,48.2,21.0,Electronics,Silver,3470.4
+298,65,Female,71790.0,3,73.79,56.0,Home & Garden,Silver,2656.44
+299,69,Male,93179.0,3,10.0,18.0,Home & Garden,Silver,360.0
+300,66,Male,63816.0,8,121.19,37.0,Home & Garden,Platinum,11634.24
+301,19,Female,55006.0,4,66.26,39.0,Apparel,Platinum,3180.48
+302,18,Female,98861.0,3,86.16,6.0,Electronics,Bronze,3101.76
+303,65,Male,38936.0,4,82.81,13.0,Electronics,Gold,3974.88
+304,29,Male,25421.0,6,119.19,30.0,Sports,Bronze,8581.68
+305,22,Female,72920.0,5,10.0,2.0,Apparel,Bronze,600.0
+306,54,Female,55963.0,7,78.93,13.0,Home & Garden,Silver,6630.12
+307,49,Female,46618.0,10,115.12,23.0,Electronics,Silver,13814.4
+308,26,Male,77750.0,8,71.57,120.0,Electronics,Gold,6870.72
+309,58,Male,69388.0,7,41.71,19.0,Beauty,Bronze,3503.64
+310,52,Female,54847.0,5,53.86,51.0,Home & Garden,Silver,3231.6
+311,36,Female,41955.0,5,61.25,17.0,Home & Garden,Gold,3675.0
+312,65,Male,80704.0,6,49.76,48.0,Apparel,Gold,3582.72
+313,33,Female,76704.0,6,69.65,27.0,Beauty,Bronze,5014.8
+314,20,Female,63215.0,3,127.79,65.0,Electronics,Bronze,4600.44
+315,37,Male,98239.0,7,54.09,16.0,Electronics,Silver,4543.56
+316,41,Male,45738.0,4,57.93,28.0,Home & Garden,Bronze,2780.64
+317,50,Male,37541.0,7,91.09,30.0,Apparel,Platinum,7651.56
+318,41,Male,52546.0,6,68.88,16.0,Apparel,Gold,4959.36
+319,69,Female,64179.0,7,28.48,5.0,Home & Garden,Bronze,2392.32
+320,28,Female,69380.0,4,72.86,3.0,Home & Garden,Bronze,3497.28
+321,66,Male,60658.0,3,71.54,1.0,Beauty,Bronze,2575.44
+322,25,Female,71337.0,4,109.15,62.0,Apparel,Gold,5239.2
+323,53,Female,42472.0,6,40.97,8.0,Electronics,Bronze,2949.84
+324,55,Female,90988.0,5,109.38,7.0,Apparel,Silver,6562.8
+325,57,Female,63521.0,5,71.58,40.0,Sports,Silver,4294.8
+326,37,Female,85111.0,12,36.22,12.0,Home & Garden,Silver,5215.68
+327,52,Female,71169.0,6,29.19,21.0,Beauty,Bronze,2101.68
+328,65,Female,73222.0,4,142.7,5.0,Electronics,Bronze,6849.6
+329,42,Female,75256.0,6,69.4,96.0,Home & Garden,Gold,4996.8
+330,52,Male,73059.0,6,107.78,57.0,Electronics,Gold,7760.16
+331,42,Male,76569.0,9,15.22,60.0,Home & Garden,Gold,1643.76
+332,46,Male,88925.0,9,167.32,16.0,Sports,Bronze,18070.56
+333,35,Male,68537.0,5,106.26,43.0,Sports,Bronze,6375.6
+334,63,Male,77762.0,7,66.06,5.0,Home & Garden,Silver,5549.04
+335,35,Female,63385.0,10,64.28,1.0,Apparel,Bronze,7713.6
+336,19,Male,90922.0,2,100.71,1.0,Sports,Gold,2417.04
+337,52,Male,52825.0,5,98.7,27.0,Beauty,Silver,5922.0
+338,33,Male,97417.0,5,81.39,18.0,Electronics,Bronze,4883.4
+339,58,Female,64277.0,5,75.38,22.0,Home & Garden,Gold,4522.8
+340,53,Female,39246.0,7,94.64,1.0,Apparel,Platinum,7949.76
+341,50,Female,67306.0,4,14.04,16.0,Home & Garden,Bronze,673.92
+342,21,Female,52741.0,7,62.01,38.0,Apparel,Silver,5208.84
+343,50,Male,80132.0,4,17.36,18.0,Home & Garden,Bronze,833.28
+344,31,Male,53253.0,8,96.16,40.0,Apparel,Bronze,9231.36
+345,38,Female,56969.0,5,51.35,8.0,Electronics,Bronze,3081.0
+346,65,Non-binary,30988.0,7,19.99,50.0,Home & Garden,Silver,1679.16
+347,37,Male,56858.0,5,47.22,27.0,Beauty,Platinum,2833.2
+348,25,Female,21370.0,8,80.23,7.0,Beauty,Silver,7702.08
+349,24,Female,36490.0,5,67.82,8.0,Apparel,Bronze,4069.2
+350,20,Female,78687.0,3,33.94,30.0,Sports,Silver,1221.84
+351,34,Female,79144.0,8,15.33,53.0,Sports,Bronze,1471.68
+352,50,Female,72658.0,12,77.59,16.0,Electronics,Gold,11172.96
+353,65,Female,47594.0,10,54.67,9.0,Electronics,Silver,6560.4
+354,29,Female,64141.0,3,65.97,61.0,Beauty,Bronze,2374.92
+355,68,Female,64935.0,3,69.41,33.0,Beauty,Bronze,2498.76
+356,39,Male,44149.0,9,90.05,18.0,Sports,Gold,9725.4
+357,39,Female,92061.0,7,104.64,20.0,Sports,Bronze,8789.76
+358,63,Male,80793.0,4,80.13,7.0,Home & Garden,Gold,3846.24
+359,47,Female,61023.0,5,63.78,30.0,Home & Garden,Bronze,3826.8
+360,55,Non-binary,65484.0,3,75.87,13.0,Electronics,Bronze,2731.32
+361,55,Female,68751.0,4,63.13,120.0,Apparel,Silver,3030.24
+362,62,Female,28249.0,5,17.51,20.0,Apparel,Gold,1050.6
+363,68,Non-binary,60551.0,4,113.22,20.0,Home & Garden,Gold,5434.56
+364,25,Male,52724.0,4,106.62,25.0,Home & Garden,Bronze,5117.76
+365,44,Male,46971.0,8,144.59,75.0,Beauty,Bronze,13880.64
+366,44,Female,59940.0,7,154.82,48.0,Apparel,Bronze,13004.88
+367,51,Female,97358.0,4,33.84,18.0,Home & Garden,Silver,1624.32
+368,38,Male,76535.0,5,63.26,38.0,Electronics,Silver,3795.6
+369,47,Male,54719.0,6,162.9,26.0,Apparel,Gold,11728.8
+370,50,Male,75306.0,4,73.58,20.0,Beauty,Gold,3531.84
+371,45,Male,90188.0,3,83.55,6.0,Beauty,Bronze,3007.8
+372,64,Female,81643.0,7,21.76,19.0,Sports,Silver,1827.84
+373,50,Male,66073.0,9,80.26,8.0,Apparel,Gold,8668.08
+374,22,Female,53355.0,9,142.62,74.0,Home & Garden,Gold,15402.96
+375,65,Female,77568.0,7,120.03,12.0,Apparel,Bronze,10082.52
+376,36,Female,72083.0,7,53.65,91.0,Apparel,Bronze,4506.6
+377,21,Male,81113.0,7,61.13,23.0,Sports,Silver,5134.92
+378,52,Female,76433.0,9,35.42,30.0,Beauty,Bronze,3825.36
+379,66,Female,83892.0,6,45.21,23.0,Sports,Bronze,3255.12
+380,34,Male,55366.0,3,10.0,4.0,Electronics,Bronze,360.0
+381,61,Female,88713.0,7,72.03,14.0,Sports,Silver,6050.52
+382,45,Male,68557.0,2,127.85,3.0,Electronics,Bronze,3068.4
+383,47,Female,102355.0,3,87.44,29.0,Sports,Bronze,3147.84
+384,46,Male,52595.0,5,122.82,18.0,Apparel,Bronze,7369.2
+385,63,Male,96247.0,5,112.56,45.0,Apparel,Gold,6753.6
+386,70,Female,68562.0,6,55.86,7.0,Home & Garden,Gold,4021.92
+387,23,Female,53274.0,8,48.42,5.0,Sports,Silver,4648.32
+388,52,Female,56290.0,5,49.76,16.0,Electronics,Silver,2985.6
+389,58,Female,59234.0,6,14.9,78.0,Apparel,Platinum,1072.8
+390,54,Non-binary,72635.0,7,76.13,37.0,Sports,Bronze,6394.92
+391,41,Female,74411.0,1,10.0,16.0,Apparel,Bronze,120.0
+392,46,Male,54673.0,3,95.7,22.0,Electronics,Bronze,3445.2
+393,66,Female,64562.0,7,77.52,3.0,Apparel,Bronze,6511.68
+394,63,Male,103561.0,4,91.5,120.0,Apparel,Bronze,4392.0
+395,70,Male,96096.0,7,112.0,33.0,Sports,Gold,9408.0
+396,48,Male,72854.0,7,81.96,10.0,Beauty,Silver,6884.64
+397,52,Female,65684.0,10,132.11,26.0,Home & Garden,Silver,15853.2
+398,50,Female,67161.0,3,96.77,3.0,Sports,Gold,3483.72
+399,69,Female,76043.0,4,48.5,101.0,Home & Garden,Bronze,2328.0
+400,38,Male,46590.0,4,66.68,6.0,Electronics,Bronze,3200.64
+401,49,Male,60367.0,6,10.0,31.0,Apparel,Silver,720.0
+402,40,Non-binary,34965.0,9,43.42,8.0,Apparel,Silver,4689.36
+403,50,Female,72186.0,7,61.67,38.0,Electronics,Bronze,5180.28
+404,20,Male,76650.0,5,94.12,45.0,Sports,Silver,5647.2
+405,35,Male,56303.0,6,48.74,34.0,Beauty,Silver,3509.28
+406,42,Female,93332.0,5,31.38,29.0,Apparel,Silver,1882.8
+407,59,Female,42936.0,6,10.0,67.0,Home & Garden,Silver,720.0
+408,48,Male,38641.0,6,54.13,2.0,Beauty,Bronze,3897.36
+409,20,Male,69040.0,9,143.28,12.0,Sports,Bronze,15474.24
+410,57,Male,83848.0,4,84.49,9.0,Sports,Silver,4055.52
+411,63,Female,95311.0,7,107.89,120.0,Home & Garden,Bronze,9062.76
+412,41,Male,56740.0,5,43.5,15.0,Beauty,Gold,2610.0
+413,67,Female,84416.0,5,19.93,40.0,Home & Garden,Silver,1195.8
+414,49,Female,64307.0,7,32.26,35.0,Home & Garden,Bronze,2709.84
+415,64,Female,61893.0,6,71.6,7.0,Electronics,Gold,5155.2
+416,39,Male,80906.0,8,10.0,8.0,Electronics,Silver,960.0
+417,40,Male,76742.0,5,39.77,10.0,Home & Garden,Bronze,2386.2
+418,19,Male,36625.0,6,54.48,16.0,Apparel,Gold,3922.56
+419,44,Female,91578.0,6,28.77,8.0,Electronics,Gold,2071.44
+420,59,Male,89842.0,10,10.0,1.0,Beauty,Silver,1200.0
+421,19,Female,53740.0,5,85.14,63.0,Electronics,Bronze,5108.4
+422,43,Male,72124.0,4,76.61,101.0,Home & Garden,Silver,3677.28
+423,34,Female,73893.0,3,102.27,13.0,Home & Garden,Gold,3681.72
+424,57,Female,69692.0,6,36.14,12.0,Sports,Bronze,2602.08
+425,50,Female,55095.0,3,101.6,1.0,Home & Garden,Bronze,3657.6
+426,26,Female,52911.0,4,128.53,34.0,Electronics,Gold,6169.44
+427,60,Male,64540.0,4,84.18,52.0,Home & Garden,Bronze,4040.64
+428,65,Male,86109.0,5,53.65,5.0,Sports,Gold,3219.0
+429,56,Female,74785.0,7,80.08,5.0,Sports,Silver,6726.72
+430,46,Male,58329.0,3,51.98,47.0,Apparel,Silver,1871.28
+431,59,Female,78891.0,5,46.15,29.0,Apparel,Bronze,2769.0
+432,43,Male,20000.0,5,98.91,1.0,Sports,Gold,5934.6
+433,52,Male,85678.0,4,70.13,29.0,Electronics,Bronze,3366.24
+434,67,Male,33685.0,7,117.18,11.0,Home & Garden,Silver,9843.12
+435,42,Female,58476.0,9,59.52,14.0,Apparel,Silver,6428.16
+436,41,Male,44846.0,8,63.06,44.0,Electronics,Silver,6053.76
+437,30,Male,41696.0,7,55.17,50.0,Apparel,Platinum,4634.28
+438,24,Female,85895.0,8,35.79,15.0,Apparel,Silver,3435.84
+439,53,Female,56581.0,7,103.5,88.0,Beauty,Bronze,8694.0
+440,62,Male,71237.0,5,151.5,16.0,Sports,Platinum,9090.0
+441,37,Male,64155.0,10,61.62,44.0,Apparel,Silver,7394.4
+442,18,Male,73587.0,5,51.18,20.0,Beauty,Bronze,3070.8
+443,25,Male,66383.0,4,48.91,68.0,Electronics,Bronze,2347.68
+444,63,Male,41906.0,5,51.21,72.0,Home & Garden,Gold,3072.6
+445,33,Female,82933.0,4,132.74,3.0,Electronics,Bronze,6371.52
+446,31,Female,56112.0,10,49.85,83.0,Sports,Silver,5982.0
+447,29,Female,36982.0,5,54.52,52.0,Beauty,Silver,3271.2
+448,68,Male,57294.0,3,31.59,47.0,Home & Garden,Bronze,1137.24
+449,40,Female,92014.0,5,85.28,7.0,Beauty,Silver,5116.8
+450,32,Male,80304.0,5,72.65,49.0,Home & Garden,Bronze,4359.0
+451,45,Male,58724.0,10,35.2,57.0,Sports,Silver,4224.0
+452,51,Male,58713.0,4,43.75,10.0,Beauty,Silver,2100.0
+453,19,Female,59211.0,8,128.65,91.0,Sports,Silver,12350.4
+454,49,Male,102381.0,10,76.14,2.0,Home & Garden,Silver,9136.8
+455,40,Female,71875.0,8,78.56,5.0,Electronics,Gold,7541.76
+456,39,Male,72741.0,9,78.7,23.0,Home & Garden,Gold,8499.6
+457,68,Female,83545.0,5,123.81,26.0,Electronics,Bronze,7428.6
+458,42,Female,69298.0,8,38.42,31.0,Home & Garden,Bronze,3688.32
+459,39,Male,60337.0,8,61.13,1.0,Home & Garden,Silver,5868.48
+460,39,Female,61466.0,11,69.09,97.0,Home & Garden,Gold,9119.88
+461,66,Female,63711.0,6,14.76,1.0,Electronics,Gold,1062.72
+462,69,Male,64330.0,7,42.94,5.0,Electronics,Gold,3606.96
+463,59,Male,78097.0,10,111.63,1.0,Home & Garden,Bronze,13395.6
+464,23,Male,65935.0,6,101.61,25.0,Sports,Silver,7315.92
+465,32,Male,78188.0,8,107.8,81.0,Apparel,Silver,10348.8
+466,60,Male,63547.0,1,54.38,33.0,Apparel,Bronze,652.56
+467,54,Female,66415.0,8,58.7,52.0,Beauty,Bronze,5635.2
+468,50,Female,29032.0,4,12.42,1.0,Home & Garden,Gold,596.16
+469,25,Female,81494.0,8,107.62,23.0,Apparel,Bronze,10331.52
+470,70,Male,71237.0,9,113.38,18.0,Apparel,Bronze,12245.04
+471,61,Male,82964.0,3,112.94,21.0,Electronics,Bronze,4065.84
+472,61,Female,20000.0,1,131.14,2.0,Sports,Gold,1573.68
+473,22,Female,102591.0,5,89.77,35.0,Electronics,Silver,5386.2
+474,56,Male,62487.0,6,129.49,21.0,Apparel,Silver,9323.28
+475,21,Female,84947.0,3,67.98,43.0,Electronics,Gold,2447.28
+476,23,Male,46282.0,3,13.15,20.0,Apparel,Bronze,473.4
+477,62,Male,76030.0,4,105.13,5.0,Beauty,Silver,5046.24
+478,49,Male,46039.0,5,11.86,31.0,Electronics,Bronze,711.6
+479,69,Female,53772.0,9,80.96,6.0,Electronics,Bronze,8743.68
+480,47,Male,99453.0,2,108.44,62.0,Home & Garden,Gold,2602.56
+481,64,Male,61568.0,5,86.35,28.0,Electronics,Gold,5181.0
+482,52,Male,68914.0,3,154.74,5.0,Electronics,Bronze,5570.64
+483,57,Male,80661.0,7,10.0,98.0,Beauty,Bronze,840.0
+484,69,Male,73922.0,3,72.1,22.0,Beauty,Silver,2595.6
+485,33,Male,67708.0,5,75.61,2.0,Sports,Bronze,4536.6
+486,30,Female,71569.0,4,27.96,30.0,Sports,Bronze,1342.08
+487,67,Male,108261.0,6,34.62,9.0,Beauty,Bronze,2492.64
+488,59,Male,63963.0,8,45.42,49.0,Electronics,Bronze,4360.32
+489,47,Female,68620.0,5,36.51,51.0,Beauty,Gold,2190.6
+490,36,Male,83912.0,7,71.22,116.0,Sports,Bronze,5982.48
+491,34,Male,84899.0,4,53.9,21.0,Beauty,Bronze,2587.2
+492,36,Male,86367.0,5,86.13,18.0,Home & Garden,Silver,5167.8
+493,45,Female,76497.0,6,97.73,42.0,Apparel,Gold,7036.56
+494,43,Female,44426.0,8,95.36,4.0,Sports,Bronze,9154.56
+495,54,Non-binary,94402.0,5,60.65,24.0,Beauty,Bronze,3639.0
+496,43,Male,44366.0,5,84.96,24.0,Sports,Bronze,5097.6
+497,70,Female,70447.0,7,111.23,3.0,Electronics,Silver,9343.32
+498,40,Male,51423.0,5,90.59,16.0,Apparel,Silver,5435.4
+499,26,Male,63846.0,4,140.06,58.0,Electronics,Gold,6722.88
+500,29,Male,70918.0,4,109.38,58.0,Beauty,Platinum,5250.24
